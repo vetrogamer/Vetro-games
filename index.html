@@ -88,6 +88,7 @@ function signup(e){e.preventDefault();const name=document.getElementById('suName
 function login(e){e.preventDefault();const email=document.getElementById('liEmail').value;if(!player||email.toLowerCase()!==player.email.toLowerCase()){toast('Demo login: create an account in this browser first.');return;}document.getElementById('loginNav').classList.add('hidden');document.getElementById('signupNav').classList.add('hidden');document.getElementById('profileNav').classList.remove('hidden');showPage('dashboard');}
 function refreshPlayer(){if(!player)return;const initial=player.name.charAt(0).toUpperCase();['dashAvatar','profileAvatar'].forEach(id=>document.getElementById(id).textContent=initial);document.getElementById('dashName').textContent=player.name;document.getElementById('dashPlayer').textContent=player.name;document.getElementById('dashId').textContent='Player ID: '+player.id;document.getElementById('profileName').textContent=player.name;document.getElementById('profilePlayerName').textContent=player.name;document.getElementById('profileUser').textContent=player.user;document.getElementById('profileId').textContent='Player ID: '+player.id;document.getElementById('profileId2').textContent=player.id;}
 function play(game){if(!player){toast('Please create an account or log in before playing.');showPage('signup');return;}toast(game+' is planned; the playable 3D game has not been built yet.');}
-renderGames();
+renderGames
+  ();
 </script>
 </body></html>
